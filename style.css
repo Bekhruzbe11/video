@@ -1,0 +1,52 @@
+*{
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+   list-style: none;
+}
+.container{
+    width: 1200px;
+    width: 100%;
+height: 100%;
+}
+
+
+
+
+.box{
+    width: 100%;
+    background-color: black;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+   
+}
+
+
+.wrapper_video{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.item1{
+    font-size: 15px;
+}
+.item2{
+    font-size: 40px;
+}
+.item3{
+    color: white;
+    padding: 10px;
+    border: 1px solid rgb(255, 44, 44);
+}
